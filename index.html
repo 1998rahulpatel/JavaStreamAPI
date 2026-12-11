@@ -42,58 +42,115 @@
         opacity: 0;
       }
       .delay-1 {
-        animation-delay: 0.05s;
+        animation-delay: 0.02s;
       }
       .delay-2 {
-        animation-delay: 0.1s;
+        animation-delay: 0.04s;
       }
       .delay-3 {
-        animation-delay: 0.15s;
+        animation-delay: 0.06s;
       }
       .delay-4 {
-        animation-delay: 0.2s;
+        animation-delay: 0.08s;
       }
       .delay-5 {
-        animation-delay: 0.25s;
+        animation-delay: 0.1s;
       }
       .delay-6 {
-        animation-delay: 0.3s;
+        animation-delay: 0.12s;
       }
       .delay-7 {
-        animation-delay: 0.35s;
+        animation-delay: 0.14s;
       }
       .delay-8 {
-        animation-delay: 0.4s;
+        animation-delay: 0.16s;
       }
       .delay-9 {
-        animation-delay: 0.45s;
+        animation-delay: 0.18s;
       }
       .delay-10 {
-        animation-delay: 0.5s;
+        animation-delay: 0.2s;
       }
       .delay-11 {
-        animation-delay: 0.55s;
+        animation-delay: 0.22s;
       }
       .delay-12 {
-        animation-delay: 0.6s;
+        animation-delay: 0.24s;
       }
       .delay-13 {
-        animation-delay: 0.65s;
+        animation-delay: 0.26s;
       }
       .delay-14 {
-        animation-delay: 0.7s;
+        animation-delay: 0.28s;
       }
       .delay-15 {
-        animation-delay: 0.75s;
+        animation-delay: 0.3s;
       }
       .delay-16 {
-        animation-delay: 0.8s;
+        animation-delay: 0.32s;
       }
       .delay-17 {
-        animation-delay: 0.85s;
+        animation-delay: 0.34s;
       }
       .delay-18 {
-        animation-delay: 0.9s;
+        animation-delay: 0.36s;
+      }
+      .delay-19 {
+        animation-delay: 0.38s;
+      }
+      .delay-20 {
+        animation-delay: 0.4s;
+      }
+      .delay-21 {
+        animation-delay: 0.42s;
+      }
+      .delay-22 {
+        animation-delay: 0.44s;
+      }
+      .delay-23 {
+        animation-delay: 0.46s;
+      }
+      .delay-24 {
+        animation-delay: 0.48s;
+      }
+      .delay-25 {
+        animation-delay: 0.5s;
+      }
+      .delay-26 {
+        animation-delay: 0.52s;
+      }
+      .delay-27 {
+        animation-delay: 0.54s;
+      }
+      .delay-28 {
+        animation-delay: 0.56s;
+      }
+      .delay-29 {
+        animation-delay: 0.58s;
+      }
+      .delay-30 {
+        animation-delay: 0.6s;
+      }
+      .delay-31 {
+        animation-delay: 0.62s;
+      }
+      .delay-32 {
+        animation-delay: 0.64s;
+      }
+      .delay-33 {
+        animation-delay: 0.66s;
+      }
+      .delay-34 {
+        animation-delay: 0.68s;
+      }
+      .delay-35 {
+        animation-delay: 0.7s;
+      }
+      .delay-36 {
+        animation-delay: 0.72s;
+      }
+      .delay-37 {
+        animation-delay: 0.74s;
       }
 
       .gradient-border {
@@ -114,9 +171,9 @@
         background-color: #1e293b;
         color: #e2e8f0;
         border-left: 4px solid #3b82f6;
-        font-size: 0.8rem;
+        font-size: 0.78rem;
         line-height: 1.5;
-        max-height: 14rem;
+        max-height: 16rem;
         overflow-y: auto;
         scrollbar-width: thin;
         scrollbar-color: #475569 #1e293b;
@@ -180,32 +237,31 @@
         border-radius: 20px;
       }
 
-      /* Java syntax highlight colors (manual spans) */
       .kw {
         color: #c084fc;
-      } /* keywords: public, class, void, new, return, etc. */
+      }
       .typ {
         color: #7dd3fc;
-      } /* types: Employee, String, List, Optional */
+      }
       .str {
         color: #86efac;
-      } /* string literals */
+      }
       .num {
         color: #fca5a5;
-      } /* numbers */
+      }
       .cmt {
         color: #64748b;
         font-style: italic;
-      } /* comments */
+      }
       .ann {
         color: #fbbf24;
-      } /* annotations: @Override */
+      }
       .fn {
         color: #fde68a;
-      } /* method names */
+      }
       .op {
         color: #f472b6;
-      } /* operators like -> */
+      }
 
       details > summary {
         list-style: none;
@@ -785,7 +841,7 @@
         ></div>
         <span
           class="text-xs font-semibold text-gray-500 uppercase tracking-widest whitespace-nowrap"
-          >Key Questions &amp; Answers</span
+          >All 37 Questions</span
         >
         <div
           class="h-px flex-1 bg-gradient-to-r from-transparent via-gray-300 to-transparent"
@@ -793,7 +849,7 @@
       </div>
     </div>
 
-    <!-- MAIN GRID: each question card -->
+    <!-- MAIN GRID: ALL 37 QUESTION CARDS -->
     <main
       class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6"
     >
@@ -832,7 +888,18 @@
               ...}<br />
               Employee{id=3, firstName='Michael', lastName='Johnson',
               salary=75000.0, ...}<br />
-              ... (6 more)
+              Employee{id=5, firstName='David', lastName='Williams',
+              salary=91000.0, ...}<br />
+              Employee{id=6, firstName='Sarah', lastName='Davis',
+              salary=58000.0, ...}<br />
+              Employee{id=7, firstName='Robert', lastName='Miller',
+              salary=67000.0, ...}<br />
+              Employee{id=8, firstName='Jessica', lastName='Wilson',
+              salary=72000.0, ...}<br />
+              Employee{id=9, firstName='William', lastName='Moore',
+              salary=83000.0, ...}<br />
+              Employee{id=10, firstName='Ashley', lastName='Taylor',
+              salary=51000.0, ...}
             </div>
           </div>
         </div>
@@ -870,7 +937,13 @@
             >
               [Employee{id=1, firstName='John', age=28, ...},<br />
               Employee{id=2, firstName='Jane', age=34, ...},<br />
-              ... 9 employees total]
+              Employee{id=3, firstName='Michael', age=41, ...},<br />
+              Employee{id=5, firstName='David', age=45, ...},<br />
+              Employee{id=6, firstName='Sarah', age=30, ...},<br />
+              Employee{id=7, firstName='Robert', age=38, ...},<br />
+              Employee{id=8, firstName='Jessica', age=29, ...},<br />
+              Employee{id=9, firstName='William', age=50, ...},<br />
+              Employee{id=10, firstName='Ashley', age=27, ...}]
             </div>
           </div>
         </div>
@@ -951,9 +1024,47 @@
         </div>
       </div>
 
-      <!-- Q6 -->
+      <!-- Q5 -->
       <div
         class="question-card card-animate delay-5 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-pink-100 text-pink-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q5</span
+            >
+            <span class="text-xs text-gray-400 code-font">map + distinct</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Extract employee first names, remove duplicates and collect them
+            into a List
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;String&gt; firstNameList = employees.stream()
+    .map(Employee::getFirstName)
+    .distinct()
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              [John, Jane, Michael, Emily, David, Sarah, Robert, Jessica,
+              William, Ashley]
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div
+        class="question-card card-animate delay-6 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -980,8 +1091,129 @@
             <div
               class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
             >
-              [Banking App, Payment Gateway, E-Commerce, CRM,<br />
-              Microservices, HR Portal, Cloud Migration]
+              [Banking App, Payment Gateway, E-Commerce, CRM, Microservices, HR
+              Portal, Cloud Migration]
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div
+        class="question-card card-animate delay-7 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q7</span
+            >
+            <span class="text-xs text-gray-400 code-font">sorted</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Sort employees by salary in ascending order
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;Employee&gt; sortedSalaries = employees.stream()
+    .sorted(Comparator.comparingDouble(Employee::getSalary))
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=4, firstName='Emily', salary=48000.0, ...}<br />
+              Employee{id=10, firstName='Ashley', salary=51000.0, ...}<br />
+              Employee{id=1, firstName='John', salary=55000.0, ...}<br />
+              Employee{id=6, firstName='Sarah', salary=58000.0, ...}<br />
+              Employee{id=2, firstName='Jane', salary=62000.0, ...}<br />
+              Employee{id=7, firstName='Robert', salary=67000.0, ...}<br />
+              Employee{id=8, firstName='Jessica', salary=72000.0, ...}<br />
+              Employee{id=3, firstName='Michael', salary=75000.0, ...}<br />
+              Employee{id=9, firstName='William', salary=83000.0, ...}<br />
+              Employee{id=5, firstName='David', salary=91000.0, ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q8 -->
+      <div
+        class="question-card card-animate delay-8 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q8</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >sorted + reversed</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Sort employees by salary in descending order
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;Employee&gt; sortedReverseSalaries = employees.stream()
+    .sorted(Comparator.comparingDouble(Employee::getSalary).reversed())
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output (first 3):
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=5, firstName='David', salary=91000.0, ...}<br />
+              Employee{id=9, firstName='William', salary=83000.0, ...}<br />
+              Employee{id=3, firstName='Michael', salary=75000.0, ...}<br />
+              ... (7 more)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q9 -->
+      <div
+        class="question-card card-animate delay-9 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-lime-100 text-lime-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q9</span
+            >
+            <span class="text-xs text-gray-400 code-font">map + sorted</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Extract employee salaries and sort them in ascending order
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;Double&gt; sortedSalaryUsingMap = employees.stream()
+    .map(Employee::getSalary)
+    .sorted()
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              [48000.0, 51000.0, 55000.0, 58000.0, 62000.0, 67000.0, 72000.0,
+              75000.0, 83000.0, 91000.0]
             </div>
           </div>
         </div>
@@ -989,7 +1221,7 @@
 
       <!-- Q10 -->
       <div
-        class="question-card card-animate delay-6 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-10 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1023,14 +1255,49 @@
         </div>
       </div>
 
-      <!-- Q12 -->
+      <!-- Q11 -->
       <div
-        class="question-card card-animate delay-7 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-11 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
             <span
-              class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              class="inline-block bg-cyan-100 text-cyan-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q11</span
+            >
+            <span class="text-xs text-gray-400 code-font">min</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the employee with the minimum salary
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; min = employees.stream()
+    .min(Comparator.comparingDouble(Employee::getSalary));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=4, firstName='Emily', lastName='Brown',
+              salary=48000.0, age=25, gender='Female', projects=[HR Portal]}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q12 -->
+      <div
+        class="question-card card-animate delay-12 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-fuchsia-100 text-fuchsia-800 text-xs font-semibold px-2.5 py-1 rounded-full"
               >Q12</span
             >
             <span class="text-xs text-gray-400 code-font">groupingBy</span>
@@ -1062,14 +1329,58 @@
         </div>
       </div>
 
-      <!-- Q14 -->
+      <!-- Q13 -->
       <div
-        class="question-card card-animate delay-8 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-13 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
             <span
-              class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q13</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >groupingBy + mapping</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Group employees by gender and collect only their first names
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Map&lt;String, List&lt;String&gt;&gt; groupByGenderAndName = 
+    employees.stream()
+        .collect(Collectors.groupingBy(
+            Employee::getGender,
+            Collectors.mapping(
+                Employee::getFirstName,
+                Collectors.toList()
+            )
+        ));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              {Male=[John, David, Robert, William], Female=[Jane, Michael,
+              Emily, Sarah, Jessica, Ashley]}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q14 -->
+      <div
+        class="question-card card-animate delay-14 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-1 rounded-full"
               >Q14</span
             >
             <span class="text-xs text-gray-400 code-font">counting</span>
@@ -1100,9 +1411,181 @@
         </div>
       </div>
 
+      <!-- Q15 -->
+      <div
+        class="question-card card-animate delay-15 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-violet-100 text-violet-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q15</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >sorted + findFirst</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the highest-paid employee using sorted() and findFirst()
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; first = employees.stream()
+    .sorted(Comparator.comparingDouble(Employee::getSalary).reversed())
+    .findFirst();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=5, firstName='David', salary=91000.0, ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q16 -->
+      <div
+        class="question-card card-animate delay-16 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-rose-100 text-rose-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q16</span
+            >
+            <span class="text-xs text-gray-400 code-font">findAny</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Retrieve any employee using findAny()
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; any = employees.stream().findAny();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output (typically first):
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=1, firstName='John', ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q17 -->
+      <div
+        class="question-card card-animate delay-17 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-sky-100 text-sky-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q17</span
+            >
+            <span class="text-xs text-gray-400 code-font">anyMatch</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Check whether at least one employee has salary &gt; 70,000
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>boolean anyMatch = employees.stream()
+    .anyMatch(emp -&gt; emp.getSalary() &gt; 70000);</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              true
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q18 -->
+      <div
+        class="question-card card-animate delay-18 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-slate-100 text-slate-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q18</span
+            >
+            <span class="text-xs text-gray-400 code-font">allMatch</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Check whether all employees are male
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>boolean allMatch = employees.stream()
+    .allMatch(emp -&gt; emp.getGender().equals("Male"));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              false
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q19 -->
+      <div
+        class="question-card card-animate delay-19 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-stone-100 text-stone-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q19</span
+            >
+            <span class="text-xs text-gray-400 code-font">noneMatch</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Check whether no employee is younger than 17
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>boolean noneMatch = employees.stream()
+    .noneMatch(emp -&gt; emp.getAge() &lt; 17);</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              true
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q20 -->
       <div
-        class="question-card card-animate delay-9 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-20 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1138,9 +1621,45 @@
         </div>
       </div>
 
+      <!-- Q21 -->
+      <div
+        class="question-card card-animate delay-21 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q21</span
+            >
+            <span class="text-xs text-gray-400 code-font">sorted + skip</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the third-highest-paid employee (duplicates count as separate)
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; thirdHighest = employees.stream()
+    .sorted(Comparator.comparingDouble(Employee::getSalary).reversed())
+    .skip(2)
+    .findFirst();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=3, firstName='Michael', salary=75000.0, ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q22 -->
       <div
-        class="question-card card-animate delay-10 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-22 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1176,9 +1695,89 @@
         </div>
       </div>
 
+      <!-- Q23 -->
+      <div
+        class="question-card card-animate delay-23 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-fuchsia-100 text-fuchsia-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q23</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >groupingBy + counting</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Count the frequency of each character in a list
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;Character&gt; chars = List.of('a','b','c','a','b','a','d','c');
+Map&lt;Character, Long&gt; charCount = chars.stream()
+    .collect(Collectors.groupingBy(
+        Function.identity(),
+        Collectors.counting()
+    ));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              {a=3, b=2, c=2, d=1}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q24 -->
+      <div
+        class="question-card card-animate delay-24 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-lime-100 text-lime-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q24</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >distinct + skip(1)</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the second-highest distinct salary
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Double&gt; secondHighest = employees.stream()
+    .map(Employee::getSalary)
+    .distinct()
+    .sorted(Comparator.reverseOrder())
+    .skip(1)
+    .findFirst();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              83000.0
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q25 -->
       <div
-        class="question-card card-animate delay-11 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-25 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1219,9 +1818,228 @@
         </div>
       </div>
 
+      <!-- Q26 -->
+      <div
+        class="question-card card-animate delay-26 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q26</span
+            >
+            <span class="text-xs text-gray-400 code-font">averagingDouble</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the average salary of all employees
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Double averageSalary = employees.stream()
+    .collect(Collectors.averagingDouble(Employee::getSalary));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              66200.0
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q27 -->
+      <div
+        class="question-card card-animate delay-27 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q27</span
+            >
+            <span class="text-xs text-gray-400 code-font">summingDouble</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the total salary of all employees
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Double totalSalary = employees.stream()
+    .collect(Collectors.summingDouble(Employee::getSalary));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              662000.0
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q28 -->
+      <div
+        class="question-card card-animate delay-28 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q28</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >filter + startsWith</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find employees whose first names start with J
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;Employee&gt; employeesStartingWithJ = employees.stream()
+    .filter(emp -&gt; emp.getFirstName().startsWith("J"))
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=1, firstName='John', ...}<br />
+              Employee{id=2, firstName='Jane', ...}<br />
+              Employee{id=8, firstName='Jessica', ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q29 -->
+      <div
+        class="question-card card-animate delay-29 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q29</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >min + comparingInt</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the youngest employee
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; youngest = employees.stream()
+    .min(Comparator.comparingInt(Employee::getAge));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=4, firstName='Emily', age=25, ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q30 -->
+      <div
+        class="question-card card-animate delay-30 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q30</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >max + comparingInt</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find the oldest employee
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Optional&lt;Employee&gt; oldest = employees.stream()
+    .max(Comparator.comparingInt(Employee::getAge));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Employee{id=9, firstName='William', age=50, ...}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q31 -->
+      <div
+        class="question-card card-animate delay-31 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-rose-100 text-rose-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q31</span
+            >
+            <span class="text-xs text-gray-400 code-font">partitioningBy</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Partition employees by salary greater than 60,000
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Map&lt;Boolean, List&lt;Employee&gt;&gt; partition = employees.stream()
+    .collect(Collectors.partitioningBy(
+        emp -&gt; emp.getSalary() &gt; 60000
+    ));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              Salary > 60000: [Employee{id=2,...}, Employee{id=3,...},
+              Employee{id=5,...}, Employee{id=7,...}, Employee{id=8,...},
+              Employee{id=9,...}]<br />
+              Salary <= 60000: [Employee{id=1,...}, Employee{id=4,...},
+              Employee{id=6,...}, Employee{id=10,...}]
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q32 -->
       <div
-        class="question-card card-animate delay-12 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-32 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1256,9 +2074,53 @@
         </div>
       </div>
 
+      <!-- Q33 -->
+      <div
+        class="question-card card-animate delay-33 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-sky-100 text-sky-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q33</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >groupingBy + counting + filter</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Find duplicate employee full names
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Map&lt;String, Long&gt; duplicates = employees.stream()
+    .collect(Collectors.groupingBy(
+        emp -&gt; emp.getFirstName() + " " + emp.getLastName(),
+        Collectors.counting()))
+    .entrySet().stream()
+    .filter(entry -&gt; entry.getValue() &gt; 1)
+    .collect(Collectors.toMap(
+        Map.Entry::getKey,
+        Map.Entry::getValue
+    ));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              {}
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q34 -->
       <div
-        class="question-card card-animate delay-13 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-34 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1303,9 +2165,89 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
         </div>
       </div>
 
+      <!-- Q35 -->
+      <div
+        class="question-card card-animate delay-35 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q35</span
+            >
+            <span class="text-xs text-gray-400 code-font">flatMap</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Convert List&lt;List&lt;String&gt;&gt; into a single
+            List&lt;String&gt;
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>List&lt;List&lt;String&gt;&gt; nested = List.of(
+    List.of("Java", "Spring Boot"),
+    List.of("React", "JavaScript"),
+    List.of("SQL", "AWS")
+);
+List&lt;String&gt; flatList = nested.stream()
+    .flatMap(List::stream)
+    .toList();</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              [Java, Spring Boot, React, JavaScript, SQL, AWS]
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q36 -->
+      <div
+        class="question-card card-animate delay-36 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+      >
+        <div class="p-4 sm:p-5">
+          <div class="flex items-start justify-between flex-wrap gap-2">
+            <span
+              class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-full"
+              >Q36</span
+            >
+            <span class="text-xs text-gray-400 code-font"
+              >groupingBy + averagingDouble</span
+            >
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-gray-800 mt-2">
+            Create a Map of gender and average salary
+          </h2>
+          <pre
+            class="bg-gray-50 p-3 rounded-lg text-xs code-font overflow-x-auto mt-2 border border-gray-200"
+          ><code>Map&lt;String, Double&gt; avgByGender = employees.stream()
+    .collect(Collectors.groupingBy(
+        Employee::getGender,
+        Collectors.averagingDouble(Employee::getSalary)
+    ));</code></pre>
+          <div class="mt-3">
+            <p
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1"
+            >
+              Output:
+            </p>
+            <div
+              class="output-box p-3 rounded-md code-font whitespace-pre-wrap"
+            >
+              {Male=73750.0, Female=61166.666666666664}
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Q37 -->
       <div
-        class="question-card card-animate delay-14 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
+        class="question-card card-animate delay-37 bg-white rounded-xl shadow-md overflow-hidden border border-gray-100"
       >
         <div class="p-4 sm:p-5">
           <div class="flex items-start justify-between flex-wrap gap-2">
@@ -1343,12 +2285,12 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
       </div>
     </main>
 
+    <!-- FOOTER -->
     <footer class="max-w-6xl mx-auto mt-12 sm:mt-16 card-animate delay-4 px-2">
       <div class="border-t border-gray-200 pt-8 pb-6">
         <div
           class="flex flex-col md:flex-row items-center justify-between gap-6"
         >
-          <!-- Brand + tagline -->
           <div class="text-center md:text-left">
             <p
               class="text-lg font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600"
@@ -1359,10 +2301,7 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
               Crafted for interview prep — real data, real outputs.
             </p>
           </div>
-
-          <!-- Social links -->
           <div class="flex items-center gap-3">
-            <!-- Instagram -->
             <a
               href="https://www.instagram.com/r.a.h.u.l_p.a.t.e.l"
               target="_blank"
@@ -1382,8 +2321,6 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
               </svg>
               <span class="text-xs sm:text-sm font-medium">Instagram</span>
             </a>
-
-            <!-- LinkedIn -->
             <a
               href="https://www.linkedin.com/in/1998rahulpatel"
               target="_blank"
@@ -1405,8 +2342,6 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
             </a>
           </div>
         </div>
-
-        <!-- Divider + copyright row -->
         <div
           class="mt-6 pt-4 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400"
         >
@@ -1423,14 +2358,13 @@ Optional&lt;Character&gt; firstNonRepeated = freq.entrySet()
     </footer>
 
     <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
       (function () {
         const cards = document.querySelectorAll(".card-animate");
         const observer = new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.style.opacity = "1";
-              }
+              if (entry.isIntersecting) entry.target.style.opacity = "1";
             });
           },
           { threshold: 0.05 },
